@@ -1,5 +1,5 @@
 import random
-#move to own function so when the exception happens, it just starts over.
+
 def bigger_or_smaller(guess, num, tries):
     if guess < num:
         print("Higher!")
@@ -12,7 +12,6 @@ def bigger_or_smaller(guess, num, tries):
         return False
 
 def player_guesses():
-    #Fix: Move the inital number assignment to the beginning, otherwise it changes every turn
     num=random.randint(1,100)
     total_guesses = 0
     print("Take a guess between 1-100!")
@@ -30,23 +29,10 @@ def player_guesses():
 def computer_guesses():
     print('Choose a number between 1 - 100 for the computer to guess! Then tell it "higher" or "lower" or "correct".')
     game_int = 50
-    # num = int(input()) I think this variable is actually unnecessary?
     game_min = 1
     game_max = 100
-    # try:
-        # if num > 100:
-        #     print("Enter a valid integer!")
-        #     return
-        # elif num < 0:
-    #         print("Enter a valid integer!")
-    # except ValueError:
-    #         print("Enter a valid integer!")
     while True:
         print(f"{game_int}?")
-        # if game_int == game_max or game_int == game_min:
-        #     print("There are no other numbers possible.")
-        #     break
-        # I was originally trying to make a case where if the user was not being truthful the computer would eventually recognize that but i wasn
         user_validation = input()
         if user_validation == "higher":
             game_min = game_int
@@ -93,4 +79,3 @@ def main():
 
 
 main()
-# print("Temp debug print")
