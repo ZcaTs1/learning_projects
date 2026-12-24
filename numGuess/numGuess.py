@@ -55,10 +55,7 @@ def computer_guesses():
 
 
 def cheat_detection(game_min, game_max):
-    if game_min > game_max:
-        return True
-    else:
-        return False
+    return game_min > game_max
 
 def binary_algorithm(game_min, game_max):
     return game_min + (game_max - game_min) // 2
