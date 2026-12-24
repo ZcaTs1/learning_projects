@@ -22,7 +22,6 @@ def player_guesses():
             total_guesses += 1 #non integer values should not count as guess
             if bigger_or_smaller(guess, num, total_guesses):
                 return
-
         except ValueError:
             print("That is not a valid integer!")
 
@@ -50,6 +49,13 @@ def computer_guesses():
 
 
 def binary_algorithim(higher_or_lower, game_min, game_max, num):
+
+    if game_min == 99 and higher_or_lower == "higher":
+        return 100
+
+    if game_max == 2 and higher_or_lower == "lower":
+        return 1
+
     if higher_or_lower == "higher":
         diff = (game_max - num) // 2
         return num + diff
@@ -74,6 +80,7 @@ def main():
                 print("Type 1 or 2!")
         except ValueError:
             print("Enter 1 or 2!")
+        break
 
 
 
