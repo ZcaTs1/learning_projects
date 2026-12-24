@@ -83,7 +83,5 @@ def main():
         except ValueError:
             print("Type 1, 2, or 3!")
 
-
-
-
-main()
+if __name__ == "__main__":
+    main()
