@@ -57,8 +57,6 @@ def computer_guesses():
 def cheat_detection(game_min, game_max):
     if game_min > game_max:
         return True
-    if game_max < game_min:
-        return True
     else:
         return False
 
