@@ -68,7 +68,8 @@ def main():
     print("Would you like to")
     print("1. Have the computer guess")
     print("2. Have yourself guess")
-    print('Type "1" or "2"')
+    print("3. Quit")
+    print('Type "1" "2" or "3"')
     while True:
         try:
             answer = int(input())
@@ -76,11 +77,12 @@ def main():
                 computer_guesses()
             elif answer == 2:
                 player_guesses()
+            elif answer == 3:
+                break()
             else:
-                print("Type 1 or 2!")
+                print("Type 1, 2, or 3!")
         except ValueError:
-            print("Enter 1 or 2!")
-        break
+            print("Type 1, 2, or 3!")
 
 
 
