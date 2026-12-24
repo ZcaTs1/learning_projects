@@ -1,4 +1,4 @@
-import random
+import random, time
 
 def bigger_or_smaller(guess, num, tries):
     if guess < num:
@@ -35,9 +35,17 @@ def computer_guesses():
         user_validation = input()
         if user_validation == "higher":
             game_min = game_int + 1
+            if cheat_detection(game_min, game_max):
+                print("Liar.")
+                time.sleep(3)
+                break
             game_int = binary_algorithm(game_min, game_max)
         elif user_validation == "lower":
             game_max = game_int - 1
+            if cheat_detection(game_min, game_max):
+                print("Liar.")
+                time.sleep(3)
+                break
             game_int = binary_algorithm(game_min, game_max)
         elif user_validation == "correct":
             print("Thank you for playing with me!")
@@ -46,7 +54,13 @@ def computer_guesses():
             print("Enter higher or lower or correct.")
 
 
-
+def cheat_detection(game_min, game_max):
+    if game_min > game_max:
+        return True
+    if game_max < game_min:
+        return True
+    else:
+        return False
 
 def binary_algorithm(game_min, game_max):
     return game_min + (game_max - game_min) // 2
