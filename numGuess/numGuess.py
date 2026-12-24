@@ -35,10 +35,10 @@ def computer_guesses():
         user_validation = input()
         if user_validation == "higher":
             game_min = game_int + 1
-            game_int = binary_algorithim(user_validation, game_min, game_max, game_int)
+            game_int = binary_algorithim(game_min, game_max)
         elif user_validation == "lower":
             game_max = game_int - 1
-            game_int = binary_algorithim(user_validation, game_min, game_max, game_int)
+            game_int = binary_algorithim(game_min, game_max)
         elif user_validation == "correct":
             print("Thank you for playing with me!")
             break
@@ -48,7 +48,7 @@ def computer_guesses():
 
 
 
-def binary_algorithim(game_min, game_max):
+def binary_algorithm(game_min, game_max):
     return game_min + (game_max - game_min) // 2
 
 def main():
