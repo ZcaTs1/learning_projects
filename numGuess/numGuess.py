@@ -48,7 +48,7 @@ def computer_guesses():
 
 
 
-def binary_algorithim(higher_or_lower, game_min, game_max, num):
+def binary_algorithim(game_min, game_max):
     return game_min + (game_max - game_min) // 2
 
 def main():
