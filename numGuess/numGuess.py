@@ -52,12 +52,12 @@ def binary_algorithm(game_min, game_max):
     return game_min + (game_max - game_min) // 2
 
 def main():
-    print("Would you like to")
-    print("1. Have the computer guess")
-    print("2. Have yourself guess")
-    print("3. Quit")
-    print('Type "1" "2" or "3"')
     while True:
+        print("Would you like to")
+        print("1. Have the computer guess")
+        print("2. Have yourself guess")
+        print("3. Quit")
+        print('Type "1" "2" or "3"')
         try:
             answer = int(input())
             if answer == 1:
